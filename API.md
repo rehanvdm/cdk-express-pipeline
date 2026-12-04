@@ -4,7 +4,7 @@
 
 ### ExpressStack <a name="ExpressStack" id="cdk-express-pipeline.ExpressStack"></a>
 
-- *Implements:* <a href="#cdk-express-pipeline.IExpressStack">IExpressStack</a>
+- *Implements:* constructs.IConstruct, constructs.IDependable, aws-cdk-lib.ITaggable, <a href="#cdk-express-pipeline.IExpressStack">IExpressStack</a>
 
 A CDK Express Pipeline Stack that belongs to an ExpressStage.
 
