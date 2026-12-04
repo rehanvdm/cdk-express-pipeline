@@ -1,6 +1,5 @@
 import * as cdk from 'aws-cdk-lib';
-import { App } from 'aws-cdk-lib';
-import { StackProps } from 'aws-cdk-lib/core/lib/stack';
+import { App, StackProps } from 'aws-cdk-lib';
 import { Construct } from 'constructs';
 import { CdkExpressPipeline, ExpressStack, ExpressStage, ExpressWave, ExpressWaveProps } from '../src';
 import { CdkExpressPipelineLegacy } from '../src/cdk-express-pipeline-legacy';

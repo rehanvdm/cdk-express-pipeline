@@ -1,5 +1,4 @@
-import { Names, Stack } from 'aws-cdk-lib';
-import { StackProps } from 'aws-cdk-lib/core/lib/stack';
+import { Names, Stack, StackProps } from 'aws-cdk-lib';
 import { Construct } from 'constructs';
 import { CDK_EXPRESS_PIPELINE_DEPENDENCY_REASON } from './cdk-express-pipeline';
 import { ExpressStage } from './express-stage';
