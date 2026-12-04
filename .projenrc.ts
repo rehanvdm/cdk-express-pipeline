@@ -76,7 +76,9 @@ assert.ok(releaseWorkflow);
 releaseWorkflow.on({
   push: {
     branches: ['main'],
+    // GitHub needs an include pattern, otherwise the "!" patterns match nothing and no push starts a release.
     paths: [
+      '**',
       '!docs/**',
       '!.github/workflows/deploy-docs.yml',
     ],
